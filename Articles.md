@@ -1,0 +1,6 @@
+- SOAK arXiv paper, https://arxiv.org/abs/2410.08643
+- Blog describing new SameOtherSizes resampler, https://tdhock.github.io/blog/2024/cv-all-same-new/
+- When is All better than Same? https://tdhock.github.io/blog/2024/when-is-all-better-than-same/
+- Cross-validation with variable sized train sets, https://tdhock.github.io/blog/2023/variable-size-train/
+- Generalization to new subsets in R, the first implementation of SOAK in mlr3 framework, https://tdhock.github.io/blog/2023/R-gen-new-subsets/
+- Generalization to new subsets in python, https://tdhock.github.io/blog/2022/generalization-to-new-subsets/
