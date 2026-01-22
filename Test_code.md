@@ -66,4 +66,4 @@ table(jobs.after$error)
 ids <- jobs.after[is.na(error), job.id]
 bench.result <- mlr3batchmark::reduceResultsBatchmark(ids, reg = reg)
 bench.result$score(msr_list)
-```r
+```
