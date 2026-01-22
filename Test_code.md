@@ -32,7 +32,7 @@ if(requireNamespace("rpart")){
 msr_list <- mlr3::msrs(c("regr.rmse", "regr.mae"))
 
 ## option 1 proj funs.
-unlink(reg.dir, recursive = TRUE)
+unlink(pkg.proj.dir, recursive = TRUE)
 pkg.proj.dir <- "~/links/scratch/mlr3test"
 mlr3resampling::proj_grid(
   pkg.proj.dir,
