@@ -30,9 +30,10 @@ if(requireNamespace("rpart")){
   reg.learner.list$rpart <- mlr3::LearnerRegrRpart$new()
 }
 msr_list <- mlr3::msrs(c("regr.rmse", "regr.mae"))
+base.dir = "/scratch/tdhock"
 
 ## option 1 proj funs.
-pkg.proj.dir <- "~/links/scratch/mlr3test"
+pkg.proj.dir <- paste0(base.dir, "mlr3test")
 unlink(pkg.proj.dir, recursive = TRUE)
 mlr3resampling::proj_grid(
   pkg.proj.dir,
@@ -47,7 +48,7 @@ str(mlr3resampling::proj_fread(pkg.proj.dir))
 mlr3resampling::proj_compute_all(pkg.proj.dir)
 
 ## option 2 batchmark
-reg.dir <- "~/links/scratch/mlr3testreg"
+reg.dir <- paste0(base.dir, "mlr3testreg")
 unlink(reg.dir, recursive = TRUE)
 reg = batchtools::makeExperimentRegistry(file.dir = reg.dir)
 bgrid <- mlr3::benchmark_grid(reg.task.list, reg.learner.list, SOAK)
