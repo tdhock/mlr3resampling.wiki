@@ -1,3 +1,4 @@
+- peer-reviewed SOAK paper, https://onlinelibrary.wiley.com/doi/10.1002/sam.70055
 - SOAK arXiv paper, https://arxiv.org/abs/2410.08643
 - Blog describing new SameOtherSizes resampler, https://tdhock.github.io/blog/2024/cv-all-same-new/
 - When is All better than Same? https://tdhock.github.io/blog/2024/when-is-all-better-than-same/
