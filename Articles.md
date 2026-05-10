@@ -1,3 +1,4 @@
+- slides about novel `stratified_group_cv_RSS()` C++ code for fold assignment with strata and groups.
 - slides about `proj_*()` functions for parallel machine learning benchmarks https://docs.google.com/presentation/d/1gyK3a8zGBHo0mKJXrgkf_YaS3qMmriF2ltRY4HlAKlM/edit?usp=sharing
 - peer-reviewed SOAK paper, https://onlinelibrary.wiley.com/doi/10.1002/sam.70055
 - SOAK arXiv paper, https://arxiv.org/abs/2410.08643
